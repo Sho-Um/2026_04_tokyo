@@ -1,0 +1,1347 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>東京旅行日程案 — 2026.04.19–21</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700;800&family=Zen+Maru+Gothic:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg-deep: #0a0b1a;
+  --bg-card: #111228;
+  --bg-card-hover: #181a38;
+  --bg-surface: #1a1c3a;
+  --gold: #d4a853;
+  --gold-light: #f0d48a;
+  --gold-dim: #9a7a3a;
+  --pink: #e8739e;
+  --pink-soft: #f2a5c3;
+  --blue-magic: #5b7fff;
+  --blue-glow: #7ba3ff;
+  --purple: #9b7adb;
+  --purple-soft: #c4aaef;
+  --teal: #5ecfcf;
+  --text-primary: #eae8f5;
+  --text-secondary: #a9a7c0;
+  --text-muted: #6e6d88;
+  --border: rgba(212, 168, 83, 0.12);
+  --border-strong: rgba(212, 168, 83, 0.25);
+  --shadow-glow: 0 0 60px rgba(91, 127, 255, 0.08), 0 0 120px rgba(155, 122, 219, 0.05);
+  --font-display: 'Shippori Mincho', serif;
+  --font-body: 'Zen Maru Gothic', sans-serif;
+  --radius: 16px;
+  --radius-sm: 10px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  background: var(--bg-deep);
+}
+
+body {
+  font-family: var(--font-body);
+  font-weight: 400;
+  color: var(--text-primary);
+  background: var(--bg-deep);
+  line-height: 1.85;
+  overflow-x: hidden;
+}
+
+/* ===== SPARKLE BACKGROUND ===== */
+body::before {
+  content: '';
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background:
+    radial-gradient(1.5px 1.5px at 15% 25%, rgba(212,168,83,0.4) 50%, transparent 50%),
+    radial-gradient(1px 1px at 45% 15%, rgba(232,115,158,0.3) 50%, transparent 50%),
+    radial-gradient(1.5px 1.5px at 75% 35%, rgba(91,127,255,0.35) 50%, transparent 50%),
+    radial-gradient(1px 1px at 25% 65%, rgba(155,122,219,0.3) 50%, transparent 50%),
+    radial-gradient(1.5px 1.5px at 85% 75%, rgba(212,168,83,0.3) 50%, transparent 50%),
+    radial-gradient(1px 1px at 55% 85%, rgba(91,127,255,0.25) 50%, transparent 50%),
+    radial-gradient(1px 1px at 35% 45%, rgba(232,115,158,0.2) 50%, transparent 50%),
+    radial-gradient(1.5px 1.5px at 65% 55%, rgba(155,122,219,0.25) 50%, transparent 50%),
+    radial-gradient(1px 1px at 90% 20%, rgba(212,168,83,0.35) 50%, transparent 50%),
+    radial-gradient(1px 1px at 10% 90%, rgba(91,127,255,0.3) 50%, transparent 50%);
+  background-size: 400px 400px;
+  pointer-events: none;
+  z-index: 0;
+  animation: sparkleFloat 25s ease-in-out infinite alternate;
+}
+
+@keyframes sparkleFloat {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-30px); }
+}
+
+/* ===== NAVIGATION ===== */
+nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  background: rgba(10, 11, 26, 0.8);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border);
+  transition: all 0.4s ease;
+}
+
+nav.scrolled {
+  background: rgba(10, 11, 26, 0.95);
+  box-shadow: 0 4px 30px rgba(0,0,0,0.3);
+}
+
+.nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+}
+
+.nav-logo {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, var(--gold), var(--pink));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: 0.05em;
+}
+
+.nav-links {
+  display: flex;
+  gap: 0.25rem;
+  list-style: none;
+}
+
+.nav-links a {
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-size: 0.78rem;
+  font-weight: 500;
+  padding: 0.5rem 0.85rem;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.nav-links a:hover, .nav-links a.active {
+  color: var(--gold-light);
+  background: rgba(212,168,83,0.08);
+}
+
+/* ===== HERO ===== */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -50%; left: -50%;
+  width: 200%; height: 200%;
+  background:
+    radial-gradient(ellipse at 30% 50%, rgba(91,127,255,0.08) 0%, transparent 55%),
+    radial-gradient(ellipse at 70% 40%, rgba(155,122,219,0.06) 0%, transparent 50%),
+    radial-gradient(ellipse at 50% 80%, rgba(232,115,158,0.05) 0%, transparent 45%);
+  animation: heroGlow 12s ease-in-out infinite alternate;
+}
+
+@keyframes heroGlow {
+  0% { transform: rotate(0deg) scale(1); }
+  100% { transform: rotate(8deg) scale(1.05); }
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-badge {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--gold);
+  background: rgba(212,168,83,0.1);
+  border: 1px solid rgba(212,168,83,0.2);
+  padding: 0.5rem 1.5rem;
+  border-radius: 100px;
+  margin-bottom: 2.5rem;
+}
+
+.hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2.8rem, 7vw, 5.5rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  margin-bottom: 1.5rem;
+}
+
+.hero h1 .line1 {
+  display: block;
+  background: linear-gradient(135deg, var(--text-primary) 0%, var(--gold-light) 50%, var(--pink-soft) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero h1 .line2 {
+  display: block;
+  font-size: 0.45em;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  background: linear-gradient(90deg, var(--text-secondary), var(--purple-soft));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-top: 0.5rem;
+}
+
+.hero-dates {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 2.5rem;
+}
+
+.hero-date-chip {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 100px;
+  padding: 0.6rem 1.2rem;
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  transition: all 0.3s ease;
+}
+
+.hero-date-chip:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-2px);
+}
+
+.hero-date-chip .chip-icon {
+  width: 28px; height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+}
+
+.chip-day1 .chip-icon { background: rgba(212,168,83,0.15); }
+.chip-day2 .chip-icon { background: rgba(232,115,158,0.15); }
+.chip-day3 .chip-icon { background: rgba(91,127,255,0.15); }
+
+.scroll-indicator {
+  position: absolute;
+  bottom: 3rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-muted);
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  animation: scrollBounce 2s ease-in-out infinite;
+}
+
+.scroll-indicator .arrow {
+  width: 20px; height: 20px;
+  border-right: 1.5px solid var(--gold-dim);
+  border-bottom: 1.5px solid var(--gold-dim);
+  transform: rotate(45deg);
+}
+
+@keyframes scrollBounce {
+  0%, 100% { transform: translateX(-50%) translateY(0); }
+  50% { transform: translateX(-50%) translateY(8px); }
+}
+
+/* ===== MAIN LAYOUT ===== */
+main {
+  position: relative;
+  z-index: 1;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 1.5rem 6rem;
+}
+
+/* ===== SECTION HEADERS ===== */
+.section-header {
+  text-align: center;
+  padding: 6rem 0 3rem;
+}
+
+.section-header .section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-body);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+  padding: 0.4rem 1rem;
+  border-radius: 100px;
+}
+
+.section-label-gold { color: var(--gold); background: rgba(212,168,83,0.08); border: 1px solid rgba(212,168,83,0.15); }
+.section-label-pink { color: var(--pink); background: rgba(232,115,158,0.08); border: 1px solid rgba(232,115,158,0.15); }
+.section-label-blue { color: var(--blue-magic); background: rgba(91,127,255,0.08); border: 1px solid rgba(91,127,255,0.15); }
+.section-label-purple { color: var(--purple); background: rgba(155,122,219,0.08); border: 1px solid rgba(155,122,219,0.15); }
+.section-label-teal { color: var(--teal); background: rgba(94,207,207,0.08); border: 1px solid rgba(94,207,207,0.15); }
+
+.section-header h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+
+.section-header p {
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+  max-width: 600px;
+  margin: 1rem auto 0;
+}
+
+/* ===== CARDS ===== */
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--gold), var(--pink), var(--blue-magic), transparent);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.card:hover {
+  border-color: var(--border-strong);
+  background: var(--bg-card-hover);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-glow);
+}
+
+.card:hover::before { opacity: 1; }
+
+.card h3 {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: var(--text-primary);
+}
+
+.card p, .card li {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  line-height: 1.9;
+}
+
+.card p + p { margin-top: 0.8rem; }
+
+/* ===== EXECUTIVE SUMMARY ===== */
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.summary-item {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 1.5rem;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.summary-item:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-3px);
+}
+
+.summary-item .day-num {
+  font-family: var(--font-display);
+  font-size: 2.2rem;
+  font-weight: 800;
+  line-height: 1;
+  margin-bottom: 0.5rem;
+}
+
+.day1-color { background: linear-gradient(135deg, var(--gold), var(--gold-light)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+.day2-color { background: linear-gradient(135deg, var(--pink), var(--pink-soft)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+.day3-color { background: linear-gradient(135deg, var(--blue-magic), var(--blue-glow)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+
+.summary-item .day-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 0.4rem;
+}
+
+.summary-item .day-title {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.summary-item .day-desc {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-top: 0.3rem;
+}
+
+/* ===== TIMELINE ===== */
+.timeline {
+  position: relative;
+  padding-left: 3rem;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 10px;
+  top: 0; bottom: 0;
+  width: 2px;
+  border-radius: 1px;
+}
+
+.timeline-gold::before { background: linear-gradient(180deg, var(--gold), rgba(212,168,83,0.1)); }
+.timeline-pink::before { background: linear-gradient(180deg, var(--pink), rgba(232,115,158,0.1)); }
+.timeline-blue::before { background: linear-gradient(180deg, var(--blue-magic), rgba(91,127,255,0.1)); }
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 2rem;
+}
+
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: -2.65rem;
+  top: 0.6rem;
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  border: 2px solid;
+}
+
+.timeline-gold .timeline-item::before { border-color: var(--gold); background: var(--bg-deep); }
+.timeline-pink .timeline-item::before { border-color: var(--pink); background: var(--bg-deep); }
+.timeline-blue .timeline-item::before { border-color: var(--blue-magic); background: var(--bg-deep); }
+
+.timeline-item.active::before {
+  background: var(--gold);
+  box-shadow: 0 0 12px rgba(212,168,83,0.5);
+}
+
+.timeline-pink .timeline-item.active::before {
+  background: var(--pink);
+  box-shadow: 0 0 12px rgba(232,115,158,0.5);
+}
+
+.timeline-blue .timeline-item.active::before {
+  background: var(--blue-magic);
+  box-shadow: 0 0 12px rgba(91,127,255,0.5);
+}
+
+.timeline-time {
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--gold);
+  margin-bottom: 0.3rem;
+  letter-spacing: 0.02em;
+}
+
+.timeline-pink .timeline-time { color: var(--pink); }
+.timeline-blue .timeline-time { color: var(--blue-magic); }
+
+.timeline-title {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.4rem;
+}
+
+.timeline-desc {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+
+/* ===== TABLE ===== */
+.table-wrap {
+  overflow-x: auto;
+  margin: 1.5rem 0;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.82rem;
+}
+
+thead th {
+  background: var(--bg-surface);
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  color: var(--gold);
+  text-align: left;
+  padding: 0.9rem 1rem;
+  border-bottom: 1px solid var(--border-strong);
+  white-space: nowrap;
+}
+
+tbody td {
+  padding: 0.8rem 1rem;
+  border-bottom: 1px solid var(--border);
+  color: var(--text-secondary);
+  vertical-align: top;
+}
+
+tbody tr:hover {
+  background: rgba(212,168,83,0.03);
+}
+
+tbody tr:last-child td { border-bottom: none; }
+
+td:first-child {
+  font-weight: 500;
+  color: var(--text-primary);
+  white-space: nowrap;
+}
+
+/* ===== TIPS / INFO BOXES ===== */
+.tip-box {
+  border-radius: var(--radius-sm);
+  padding: 1.2rem 1.5rem;
+  margin: 1.2rem 0;
+  font-size: 0.85rem;
+  line-height: 1.8;
+  display: flex;
+  gap: 0.8rem;
+  align-items: flex-start;
+}
+
+.tip-box .tip-icon {
+  flex-shrink: 0;
+  font-size: 1.1rem;
+  margin-top: 0.1rem;
+}
+
+.tip-gold { background: rgba(212,168,83,0.06); border: 1px solid rgba(212,168,83,0.12); color: var(--gold-light); }
+.tip-pink { background: rgba(232,115,158,0.06); border: 1px solid rgba(232,115,158,0.12); color: var(--pink-soft); }
+.tip-blue { background: rgba(91,127,255,0.06); border: 1px solid rgba(91,127,255,0.12); color: var(--blue-glow); }
+
+/* ===== DPA GRID ===== */
+.dpa-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.8rem;
+  margin: 1rem 0;
+}
+
+.dpa-item {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 1rem 1.2rem;
+  transition: all 0.3s ease;
+}
+
+.dpa-item:hover {
+  border-color: var(--border-strong);
+}
+
+.dpa-item .dpa-name {
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.2rem;
+}
+
+.dpa-item .dpa-price {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--pink);
+}
+
+.dpa-item .dpa-tag {
+  display: inline-block;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  padding: 0.15rem 0.5rem;
+  border-radius: 4px;
+  margin-top: 0.3rem;
+}
+
+.tag-paid { background: rgba(232,115,158,0.12); color: var(--pink); }
+.tag-free { background: rgba(94,207,207,0.12); color: var(--teal); }
+
+/* ===== CHECKLIST ===== */
+.checklist {
+  list-style: none;
+  margin: 1rem 0;
+}
+
+.checklist li {
+  position: relative;
+  padding: 0.7rem 0 0.7rem 2rem;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  border-bottom: 1px solid var(--border);
+  line-height: 1.7;
+}
+
+.checklist li:last-child { border-bottom: none; }
+
+.checklist li::before {
+  content: '';
+  position: absolute;
+  left: 0; top: 0.85rem;
+  width: 14px; height: 14px;
+  border: 1.5px solid var(--gold-dim);
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.checklist li:hover::before {
+  border-color: var(--gold);
+  box-shadow: 0 0 8px rgba(212,168,83,0.3);
+}
+
+.checklist li strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+/* ===== BUDGET TABLE ===== */
+.budget-total {
+  background: linear-gradient(135deg, rgba(212,168,83,0.08), rgba(232,115,158,0.06));
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  padding: 1.5rem 2rem;
+  text-align: center;
+  margin: 2rem 0;
+}
+
+.budget-total .bt-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  color: var(--text-muted);
+  margin-bottom: 0.5rem;
+}
+
+.budget-total .bt-amount {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, var(--gold), var(--pink));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.budget-total .bt-note {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-top: 0.3rem;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding: 4rem 2rem 3rem;
+  border-top: 1px solid var(--border);
+}
+
+footer p {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  letter-spacing: 0.08em;
+}
+
+footer .footer-magic {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 600;
+  background: linear-gradient(135deg, var(--gold), var(--pink), var(--blue-magic));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 0.8rem;
+}
+
+/* ===== SCROLL ANIMATIONS ===== */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 768px) {
+  .nav-links { display: none; }
+  .summary-grid { grid-template-columns: 1fr; }
+  .dpa-grid { grid-template-columns: 1fr; }
+  main { padding: 0 1rem 4rem; }
+  .card { padding: 1.5rem; }
+  .timeline { padding-left: 2.2rem; }
+  .timeline-item::before { left: -1.85rem; }
+  .section-header { padding: 4rem 0 2rem; }
+  .hero-dates { flex-direction: column; align-items: center; }
+}
+
+@media (max-width: 480px) {
+  .hero h1 { font-size: 2.2rem; }
+}
+
+/* ===== HIGHLIGHT ===== */
+.hl-gold { color: var(--gold-light); font-weight: 600; }
+.hl-pink { color: var(--pink-soft); font-weight: 600; }
+.hl-blue { color: var(--blue-glow); font-weight: 600; }
+.hl-purple { color: var(--purple-soft); font-weight: 600; }
+
+/* ===== FLOW DIAGRAM ===== */
+.flow-diagram {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  padding: 2rem 1rem;
+  margin: 1.5rem 0;
+}
+
+.flow-node {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 0.7rem 1.2rem;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.flow-node:hover {
+  border-color: var(--gold-dim);
+  transform: scale(1.05);
+}
+
+.flow-arrow {
+  color: var(--gold-dim);
+  font-size: 1rem;
+}
+
+/* ===== CAFE REC ORDER ===== */
+.cafe-order {
+  display: flex;
+  gap: 0.8rem;
+  margin: 1.5rem 0;
+  counter-reset: cafe;
+}
+
+.cafe-step {
+  flex: 1;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 1.2rem;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.cafe-step:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-2px);
+}
+
+.cafe-step::before {
+  counter-increment: cafe;
+  content: counter(cafe);
+  position: absolute;
+  top: -10px; left: 1rem;
+  width: 22px; height: 22px;
+  background: linear-gradient(135deg, var(--gold), var(--pink));
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.65rem;
+  font-weight: 800;
+  color: var(--bg-deep);
+}
+
+.cafe-step .cs-name {
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.3rem;
+  margin-top: 0.3rem;
+}
+
+.cafe-step .cs-genre {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+@media (max-width: 768px) {
+  .cafe-order { flex-direction: column; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav id="mainNav">
+  <div class="nav-inner">
+    <div class="nav-logo">✦ TOKYO 2026</div>
+    <ul class="nav-links">
+      <li><a href="#summary">概要</a></li>
+      <li><a href="#day1">DAY 1</a></li>
+      <li><a href="#day2">DAY 2</a></li>
+      <li><a href="#day3">DAY 3</a></li>
+      <li><a href="#budget">予算</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-badge">✦ TRAVEL PLAN 2026 ✦</div>
+    <h1>
+      <span class="line1">東京旅行日程案</span>
+      <span class="line2">Ginza · DisneySea · teamLab</span>
+    </h1>
+    <div class="hero-dates">
+      <div class="hero-date-chip chip-day1">
+        <div class="chip-icon">☕</div>
+        <span>4/19 銀座カフェ巡り</span>
+      </div>
+      <div class="hero-date-chip chip-day2">
+        <div class="chip-icon">✨</div>
+        <span>4/20 ディズニーシー</span>
+      </div>
+      <div class="hero-date-chip chip-day3">
+        <div class="chip-icon">🌊</div>
+        <span>4/21 チームラボ&豊洲</span>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <span>SCROLL</span>
+    <div class="arrow"></div>
+  </div>
+</section>
+
+<!-- EXECUTIVE SUMMARY -->
+<main>
+<section id="summary">
+  <div class="section-header reveal">
+    <div class="section-label section-label-gold">✦ Overview</div>
+    <h2>エグゼクティブサマリー</h2>
+    <p>広島発着 2泊3日、銀座→ディズニーシー→チームラボを効率的に巡る保守設計の旅程</p>
+  </div>
+
+  <div class="summary-grid reveal">
+    <div class="summary-item">
+      <div class="day-num day1-color">19</div>
+      <div class="day-label">APR. SAT</div>
+      <div class="day-title">銀座カフェ巡り</div>
+      <div class="day-desc">羽田着→ホテル→銀座3軒</div>
+    </div>
+    <div class="summary-item">
+      <div class="day-num day2-color">20</div>
+      <div class="day-label">APR. SUN</div>
+      <div class="day-title">ディズニーシー</div>
+      <div class="day-desc">25周年 終日パーク</div>
+    </div>
+    <div class="summary-item">
+      <div class="day-num day3-color">21</div>
+      <div class="day-label">APR. MON</div>
+      <div class="day-title">チームラボ＆豊洲</div>
+      <div class="day-desc">豊洲→teamLab→帰広</div>
+    </div>
+  </div>
+
+  <div class="card reveal">
+    <h3>移動の全体設計</h3>
+    <p>到着日の4月19日は<span class="hl-gold">銀座を主軸</span>にするのが最も実用的です。羽田到着後にホテルへ荷物を預けても、銀座なら徒歩圏でカフェを2〜3軒はしごしやすく、翌日のディズニーシーに響きにくい設計です。</p>
+    <p>移動は羽田→ホテルが実務上おおむね<span class="hl-blue">70〜85分</span>、ホテル→銀座が<span class="hl-blue">35〜45分</span>目安。15時台から十分動けます。</p>
+    <div class="flow-diagram">
+      <div class="flow-node">✈️ 羽田空港</div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-node">🏨 ホテル</div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-node">☕ 銀座</div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-node">✨ ディズニーシー</div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-node">🌊 豊洲</div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-node">✈️ 羽田空港</div>
+    </div>
+  </div>
+
+  <div class="card reveal">
+    <h3>宿泊：ザ ロイヤルパークホテル 舞浜リゾート 東京ベイ</h3>
+    <p>JR舞浜駅から車で約5分、ディズニーシー徒歩圏内。舞浜駅〜ホテル間とホテル〜パーク間のシャトルバスを運行。チェックイン前・チェックアウト後の当日荷物預かり可能、1Fフロント横のロッカーは225台（5:00〜23:00利用可）。</p>
+    <div class="tip-box tip-gold">
+      <div class="tip-icon">💡</div>
+      <div>移動設計のポイント — 初日＝街歩き優先、2日目＝開園前優先、3日目＝空港安全率優先で組んでいます。未指定の条件に対して失敗しにくい保守的な設計です。</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== DAY 1 ===== -->
+<section id="day1">
+  <div class="section-header reveal">
+    <div class="section-label section-label-gold">☕ Day 1 — April 19</div>
+    <h2>到着日は銀座を主軸に</h2>
+    <p>クラシック喫茶・和甘味・老舗コーヒーが狭い範囲に重なる銀座で、味覚の変化をつけた3軒巡り</p>
+  </div>
+
+  <div class="card reveal">
+    <h3>なぜ銀座なのか</h3>
+    <p>クラシック喫茶・百貨店系サロン・和甘味・老舗コーヒーが狭い範囲に重なっており、店間移動を徒歩でつなげやすいのが最大の利点です。清澄白河は「焙煎所を含めてコーヒーを味わう」には抜群ですが、初日はホテル荷物預けと往復移動があるので、総合効率では銀座のほうが上です。</p>
+    <p>一軒目は<span class="hl-gold">喫茶空間の満足度が高い店</span>、二軒目は<span class="hl-pink">和甘味</span>、三軒目は<span class="hl-blue">コーヒーの純度が高い店</span>という順で組みます。</p>
+  </div>
+
+  <div class="card reveal">
+    <h3>おすすめカフェ順路</h3>
+    <div class="cafe-order">
+      <div class="cafe-step">
+        <div class="cs-name">銀座ウエスト 銀座本店</div>
+        <div class="cs-genre">王道洋菓子 · 限定フレンチトースト</div>
+      </div>
+      <div class="cafe-step">
+        <div class="cs-name">TORAYA GINZA</div>
+        <div class="cs-genre">和の甘味 · 季節の生菓子＋お茶</div>
+      </div>
+      <div class="cafe-step">
+        <div class="cs-name">カフェーパウリスタ 銀座本店</div>
+        <div class="cs-genre">コーヒーで締め · 森のコーヒー</div>
+      </div>
+    </div>
+    <div class="tip-box tip-gold">
+      <div class="tip-icon">🔄</div>
+      <div>待ち時間が長い場合の差し替え候補：<span class="hl-gold">資生堂パーラー 銀座本店サロン・ド・カフェ</span>、または<span class="hl-gold">中村藤吉本店 銀座店</span>（生茶ゼリイ推し）</div>
+    </div>
+  </div>
+
+  <div class="card reveal">
+    <h3>タイムライン</h3>
+    <div class="timeline timeline-gold">
+      <div class="timeline-item">
+        <div class="timeline-time">11:45–12:20</div>
+        <div class="timeline-title">羽田着・降機・手荷物受取</div>
+        <div class="timeline-desc">定刻なら12:20前後に空港内移動を完了。航空便遅延吸収のため最低15分の余裕を見込み。</div>
+      </div>
+      <div class="timeline-item active">
+        <div class="timeline-time">12:20–13:45</div>
+        <div class="timeline-title">羽田→ホテル</div>
+        <div class="timeline-desc">東京モノレール→JR→舞浜駅→ホテルシャトル。モノレール浜松町まで最短18分、東京→舞浜が京葉線約20分、京葉線ホームまで徒歩10〜15分。実務上70〜85分。</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">13:45–14:20</div>
+        <div class="timeline-title">荷物預け・身支度</div>
+        <div class="timeline-desc">チェックイン前の荷物預かり対応。ここで重い荷物を離すだけでカフェ体験の質が上がります。</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">14:20–15:05</div>
+        <div class="timeline-title">ホテル→銀座</div>
+        <div class="timeline-desc">シャトル→京葉線で八丁堀方面→メトロ日比谷線で銀座。ドア・ツー・ドアで35〜45分目安。翌日に備えて急がないのがコツ。</div>
+      </div>
+      <div class="timeline-item active">
+        <div class="timeline-time">15:10–19:30</div>
+        <div class="timeline-title">銀座カフェ巡り</div>
+        <div class="timeline-desc">銀座ウエスト → TORAYA GINZA → カフェーパウリスタ。王道洋菓子→和の甘味→コーヒーで締める流れ。</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">19:30–20:15</div>
+        <div class="timeline-title">銀座→ホテル</div>
+        <div class="timeline-desc">翌日は終日パークなので、20時台前半には帰路に入るのがおすすめです。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card reveal">
+    <h3>カフェ比較表</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>エリア</th><th>店名</th><th>営業時間</th><th>滞在目安</th><th>おすすめ</th><th>向いている日</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>銀座</td><td>資生堂パーラー サロン・ド・カフェ</td><td>火〜土 11:00–21:00<br>日祝 11:00–20:00</td><td>60–90分</td><td>今月のパフェ</td><td>「銀座らしさ」を取りたい日</td></tr>
+          <tr><td>銀座</td><td>銀座ウエスト 銀座本店</td><td>月〜金 9:00–21:00<br>土日祝 11:00–20:00</td><td>45–75分</td><td>限定フレンチトースト</td><td>喫茶空間を重視したい日</td></tr>
+          <tr><td>銀座</td><td>カフェーパウリスタ</td><td>月〜金 9:00–20:00<br>土 9:00–19:30</td><td>45–60分</td><td>森のコーヒー</td><td>コーヒーで締めたい日</td></tr>
+          <tr><td>銀座</td><td>TORAYA GINZA</td><td>11:00–19:00</td><td>45–60分</td><td>季節の生菓子＋お茶</td><td>和の一軒を入れたい日</td></tr>
+          <tr><td>銀座</td><td>中村藤吉本店 銀座店</td><td>10:30–20:30</td><td>45–75分</td><td>生茶ゼリイ［深翠］</td><td>抹茶系を強く入れたい日</td></tr>
+          <tr><td>清澄白河</td><td>ブルーボトルコーヒー</td><td>8:00–19:00</td><td>45–60分</td><td>ドリップコーヒー</td><td>焙煎所感を味わいたい日</td></tr>
+          <tr><td>清澄白河</td><td>Allpress Espresso</td><td>平日 9:00–17:00<br>土日祝 10:00–18:00</td><td>45–60分</td><td>エスプレッソ系</td><td>コーヒー比重を上げたい日</td></tr>
+          <tr><td>豊洲</td><td>ブルーボトルコーヒー 豊洲</td><td>8:00–19:00</td><td>30–45分</td><td>軽いブレイク</td><td>4/21 前後に組みやすい</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:0.78rem; color:var(--text-muted);">銀座以外を選ぶなら、清澄白河は「コーヒーの旅」向け、豊洲は「最終日の効率」向き。初日に一番失敗しにくいのは銀座です。</p>
+  </div>
+</section>
+
+<!-- ===== DAY 2 ===== -->
+<section id="day2">
+  <div class="section-header reveal">
+    <div class="section-label section-label-pink">✨ Day 2 — April 20</div>
+    <h2>ディズニーシーは<br>朝の一時間で勝負する</h2>
+    <p>25周年イベント＆フード&ワイン・フェスティバル開催中。朝イチだけは本気で、午後は予約系と休憩で削る。</p>
+  </div>
+
+  <div class="card reveal">
+    <h3>4月20日の前提</h3>
+    <p>公式情報：開園<span class="hl-pink">9:00</span>、閉園<span class="hl-pink">21:00</span>、1デーパスポート大人<span class="hl-pink">9,400円</span>。25周年イベントとフード＆ワイン・フェスティバルが4月15日から始まった直後で、ショーは「ドリームス・テイク・フライト」「ダンス・ザ・グローブ！」「ビリーヴ！」などが動きます。</p>
+    <p>いっぽう、アクアトピア、インディ・ジョーンズ、シンドバッド、マーメイドラグーンシアター、海底2万マイルが<span class="hl-pink">休止予定</span>。東側の休止が多いので、人気施設に集中しやすい日です。</p>
+    <div class="tip-box tip-pink">
+      <div class="tip-icon">⚠️</div>
+      <div>非公式予測ではCランク・平均待ち約70分。25周年直後で「空いている平日」とは見ないほうが安全。中〜やや高混雑として行動を推奨。</div>
+    </div>
+    <div class="tip-box tip-pink">
+      <div class="tip-icon">🏨</div>
+      <div>今回の宿はハッピーエントリー対象外。一般入園前に並ぶ前提で、朝の目標は<span class="hl-pink">8:15〜8:30にゲート到着</span>。ここが遅れると、DPAや無料サービスの選択肢が狭まります。</div>
+    </div>
+  </div>
+
+  <div class="card reveal">
+    <h3>当日に使うべき4つの仕組み</h3>
+    <div class="dpa-grid">
+      <div class="dpa-item">
+        <div class="dpa-name">DPA（ディズニー・プレミアアクセス）</div>
+        <div class="dpa-price">¥1,500〜¥2,500</div>
+        <div class="dpa-tag tag-paid">有料</div>
+      </div>
+      <div class="dpa-item">
+        <div class="dpa-name">40周年記念プライオリティパス</div>
+        <div class="dpa-price">アプリ取得</div>
+        <div class="dpa-tag tag-free">無料</div>
+      </div>
+      <div class="dpa-item">
+        <div class="dpa-name">エントリー受付</div>
+        <div class="dpa-price">ショー・一部体験向け抽選</div>
+        <div class="dpa-tag tag-free">無料</div>
+      </div>
+      <div class="dpa-item">
+        <div class="dpa-name">モバイルオーダー</div>
+        <div class="dpa-price">食事待ちを短縮</div>
+        <div class="dpa-tag tag-free">無料</div>
+      </div>
+    </div>
+    <div class="tip-box tip-pink">
+      <div class="tip-icon">🎯</div>
+      <div>DPAを1本だけ買うなら<span class="hl-pink">アナ雪</span>か<span class="hl-pink">ピーターパン</span>がおすすめ。休止施設が多く人気が集中しやすい日のため、ファンタジースプリングス系を後ろ倒しにしにくい状況です。</div>
+    </div>
+  </div>
+
+  <div class="card reveal">
+    <h3>タイムライン</h3>
+    <div class="timeline timeline-pink">
+      <div class="timeline-item">
+        <div class="timeline-time">7:00–7:45</div>
+        <div class="timeline-title">朝食・出発準備</div>
+        <div class="timeline-desc">早朝に体力を使う日。水分と軽い糖質を入れておくと午後が楽に。</div>
+      </div>
+      <div class="timeline-item active">
+        <div class="timeline-time">8:00</div>
+        <div class="timeline-title">ホテル発</div>
+        <div class="timeline-desc">8:15〜8:30のゲート到着を目標に、シャトル待ちぶんを含めて8:00出発がちょうどいいです。</div>
+      </div>
+      <div class="timeline-item active">
+        <div class="timeline-time">9:00</div>
+        <div class="timeline-title">入園直後の最優先タスク</div>
+        <div class="timeline-desc">アプリで ① DPA確認（アナ雪→ピーターパン→ソアリン優先） ② 40周年PP取得 ③ エントリー受付 ④ 昼食のモバイルオーダー確保、の順で処理。</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">9:05–11:30</div>
+        <div class="timeline-title">午前の推奨ルート</div>
+        <div class="timeline-desc">ソアリン → タワー・オブ・テラー → トイ・ストーリー・マニア！の順で入口寄りの超人気アトラクションを先に処理。</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">11:40–12:20</div>
+        <div class="timeline-title">昼食</div>
+        <div class="timeline-desc">ニューヨーク・デリ推奨（モバイルオーダー対応）。アラビアンコースト側ならカスバ・フードコートもOK。</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">12:30–15:30</div>
+        <div class="timeline-title">午後前半</div>
+        <div class="timeline-desc">ファンタジースプリングスDPA消化 → 周辺を固める → 余力でセンター・オブ・ジ・アース。ショー当選時はその時刻を軸に逆算。</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">15:30–16:15</div>
+        <div class="timeline-title">意図的な休憩ブロック</div>
+        <div class="timeline-desc">セバスチャンのカリプソキッチン（モバイルオーダー対応・屋内）やアリエルのプレイグラウンドで気分転換。S.S.コロンビアとテディ・ルーズヴェルト・ラウンジは休止中。</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">16:30–18:30</div>
+        <div class="timeline-title">午後後半・ショータイム</div>
+        <div class="timeline-desc">ドリームス・テイク・フライト（15:55/17:20）またはダンス・ザ・グローブ！（16:55/18:40）を差し込み。</div>
+      </div>
+      <div class="timeline-item active">
+        <div class="timeline-time">19:15–20:15</div>
+        <div class="timeline-title">夜の締め</div>
+        <div class="timeline-desc">ビリーヴ！～シー・オブ・ドリームス～（19:15）、続いてスカイ・フル・オブ・カラーズ（20:15）。</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">20:30–21:15</div>
+        <div class="timeline-title">退園・ホテルへ</div>
+        <div class="timeline-desc">閉園直後の混雑を避け、ゆっくり退園。シャトルでホテルへ。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card reveal">
+    <h3>DPAを使わない場合の代替</h3>
+    <p>ソアリン朝イチ固定 → タワテラ → ニューヨーク・デリで早昼 → 無料サービスとショー中心で回ります。1日で「全部乗る」より、<span class="hl-pink">「午前に人気3つ＋午後は予約物＋夜ショー」</span>のほうが満足度が高くなりやすいです。</p>
+  </div>
+</section>
+
+<!-- ===== DAY 3 ===== -->
+<section id="day3">
+  <div class="section-header reveal">
+    <div class="section-label section-label-blue">🌊 Day 3 — April 21</div>
+    <h2>最終日は豊洲を<br>短く深く使う</h2>
+    <p>チームラボを軸に、前後の時間をコンパクトに活かして安全に空港へ</p>
+  </div>
+
+  <div class="card reveal">
+    <h3>基本方針</h3>
+    <p>ホテルでチェックアウト後に荷物を預け、豊洲へ移動し、<span class="hl-blue">12:30入場</span>に合わせて軽めの前後プランを入れるのが最もきれいな流れです。</p>
+    <p>teamLab公式の鉄道案内：舞浜駅→新木場駅（京葉線快速6分）→豊洲駅（有楽町線5分）→新豊洲駅（ゆりかもめ1分）→徒歩1分。ホテルからは<span class="hl-blue">35〜45分</span>前後を見ておけば足ります。</p>
+    <div class="tip-box tip-blue">
+      <div class="tip-icon">👣</div>
+      <div>teamLabの注意点 — 体験目安<span class="hl-blue">約2〜2.5時間</span>、裸足・膝程度まで濡れるエリアあり、鏡面床あり、<span class="hl-blue">再入場不可</span>。12:15ごろ現地到着を推奨。</div>
+    </div>
+    <div class="tip-box tip-blue">
+      <div class="tip-icon">🧳</div>
+      <div>出発日の荷物はホテル預けが最適。teamLabのロッカーは23cm×34cm×37cmと小さめ。大きい荷物はワイヤーロック管理です。</div>
+    </div>
+  </div>
+
+  <div class="card reveal">
+    <h3>タイムライン</h3>
+    <div class="timeline timeline-blue">
+      <div class="timeline-item">
+        <div class="timeline-time">8:00–9:00</div>
+        <div class="timeline-title">朝食・チェックアウト準備</div>
+        <div class="timeline-desc">前日の疲れが残りやすいので、朝は詰め込みすぎないほうがいいです。</div>
+      </div>
+      <div class="timeline-item active">
+        <div class="timeline-time">9:00</div>
+        <div class="timeline-title">荷物をホテルへ預ける</div>
+        <div class="timeline-desc">この一手でかなりラクに。フロント預かりを前提で考えてOK。</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">10:45</div>
+        <div class="timeline-title">ホテル発</div>
+        <div class="timeline-desc">シャトル→京葉線→有楽町線→豊洲/新豊洲。11:30前後に豊洲着を狙います。</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">11:30–12:10</div>
+        <div class="timeline-title">早めランチまたは軽いカフェ</div>
+        <div class="timeline-desc">ブルーボトルコーヒー 豊洲パークカフェやららぽーと豊洲周辺がおすすめ。</div>
+      </div>
+      <div class="timeline-item active">
+        <div class="timeline-time">12:15</div>
+        <div class="timeline-title">現地到着・整列</div>
+        <div class="timeline-desc">時間指定入場でも待機が発生しうるため、遅刻回避を優先。</div>
+      </div>
+      <div class="timeline-item active">
+        <div class="timeline-time">12:30–15:00</div>
+        <div class="timeline-title">チームラボ プラネッツ</div>
+        <div class="timeline-desc">体験時間は約2〜2.5時間目安。</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">15:10–15:50</div>
+        <div class="timeline-title">豊洲で短く一つ寄る</div>
+        <div class="timeline-desc">食事なら千客万来、見学なら豊洲市場、景色なら豊洲ぐるりパーク。欲張らず一つで十分。</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">15:50–16:35</div>
+        <div class="timeline-title">豊洲→ホテルへ荷物回収</div>
+        <div class="timeline-desc">荷物回収を最優先に戻ります。</div>
+      </div>
+      <div class="timeline-item active">
+        <div class="timeline-time">16:45–18:00</div>
+        <div class="timeline-title">ホテル→羽田空港</div>
+        <div class="timeline-desc">鉄道で羽田へ。19:40発に対して18:00前後に空港着で落ち着いて動けます。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card reveal">
+    <h3>チームラボ前後の候補</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>候補</th><th>目的</th><th>営業</th><th>ポイント</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>豊洲市場</td><td>見学</td><td>5:00–17:00</td><td>市場らしい東京感が短時間で出せる</td></tr>
+          <tr><td>豊洲 千客万来</td><td>食事</td><td>物販 10:00–18:00<br>飲食 10:00–22:00</td><td>食べる＋足湯庭園で休める</td></tr>
+          <tr><td>豊洲ぐるりパーク</td><td>景色</td><td>24時間</td><td>海沿いの開放感、teamLabの余韻に◎</td></tr>
+          <tr><td>GINZA SIX方面</td><td>買い物</td><td>銀座一丁目↔豊洲 有楽町線6分</td><td>鉄道か公式シャトルが安全</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BUDGET ===== -->
+<section id="budget">
+  <div class="section-header reveal">
+    <div class="section-label section-label-purple">💰 Budget & Checklist</div>
+    <h2>予算目安と実行チェックリスト</h2>
+    <p>ホテル代と航空券は除外した現地費用の目安（食事の好み・予算上限は未指定のため幅を持たせています）</p>
+  </div>
+
+  <div class="card reveal">
+    <h3>費用内訳</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>項目</th><th>目安</th><th>メモ</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>現地交通費</td><td>¥3,600〜5,200</td><td>羽田↔ホテル、ホテル↔銀座、ホテル↔豊洲の概算。シャトルは無料前提</td></tr>
+          <tr><td>ディズニーシー入園</td><td>¥9,400</td><td>4月20日公式価格</td></tr>
+          <tr><td>teamLab入場</td><td>¥3,800〜5,600</td><td>大人3,800円〜の変動価格制</td></tr>
+          <tr><td>DPA追加</td><td>¥0〜6,500</td><td>1本なら¥1,500〜2,500、2〜3本で¥4,000超</td></tr>
+          <tr><td>カフェ代</td><td>¥3,000〜6,500</td><td>4/19に2〜3軒、4/21に1軒の想定</td></tr>
+          <tr><td>食事代</td><td>¥6,000〜12,000</td><td>パーク食＋豊洲ランチを含む概算</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="budget-total">
+      <div class="bt-label">合計の目安</div>
+      <div class="bt-amount">¥25,800 〜 ¥45,200</div>
+      <div class="bt-note">DPAなし：¥25,800〜38,700 ／ DPAあり：¥27,300〜45,200</div>
+    </div>
+    <p style="font-size:0.85rem; color:var(--text-secondary);">DPAは1〜2本までがちょうどいいバランス。アトラクションを増やしすぎるより、夕方以降に余白を残すほうが旅行全体の印象が良くなります。</p>
+  </div>
+
+  <div class="card reveal">
+    <h3>実行チェックリスト</h3>
+    <ul class="checklist">
+      <li><strong>4/19朝まで</strong> — 銀座の候補カフェから本命3軒だけ先に決めておく</li>
+      <li><strong>4/19到着後</strong> — ホテルで荷物を預けてから都心へ出る</li>
+      <li><strong>4/20前日まで</strong> — TDRアプリを入れて、チケット連携・支払いカード確認・モバイルバッテリー準備を完了</li>
+      <li><strong>4/20朝</strong> — ホテルは8:00出発、ゲートに8:15〜8:30到着を狙う</li>
+      <li><strong>4/20入園直後</strong> — DPA → 40周年PP → エントリー受付 → 昼のモバイルオーダー、の順で操作</li>
+      <li><strong>4/20園内休憩</strong> — S.S.コロンビアとテディ・ルーズヴェルト・ラウンジは休止中。代替で休憩場所を確保</li>
+      <li><strong>4/21朝</strong> — チェックアウト後の荷物はホテル預け。teamLabのロッカーは小さめ</li>
+      <li><strong>4/21服装</strong> — 裸足・水に入る前提、膝付近まで濡れる可能性、鏡面床を意識</li>
+      <li><strong>4/21移動</strong> — 豊洲周辺の一般バスは混雑注意。空港が絡む日は鉄道優先</li>
+      <li><strong>4/21空港戻り</strong> — 保守ラインは16:45〜17:00にホテル出発。羽田19:40発に十分安全</li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-magic">✦ Have a magical trip! ✦</div>
+  <p>東京旅行日程案 — 2026.04.19–21 — Ginza · DisneySea · teamLab</p>
+</footer>
+
+<script>
+// Scroll reveal
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// Nav scroll effect
+const nav = document.getElementById('mainNav');
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('scrolled', window.scrollY > 50);
+});
+
+// Active nav link
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('.nav-links a');
+
+window.addEventListener('scroll', () => {
+  let current = '';
+  sections.forEach(section => {
+    const top = section.offsetTop - 100;
+    if (window.scrollY >= top) current = section.getAttribute('id');
+  });
+  navLinks.forEach(link => {
+    link.classList.remove('active');
+    if (link.getAttribute('href') === '#' + current) link.classList.add('active');
+  });
+});
+</script>
+</body>
+</html>

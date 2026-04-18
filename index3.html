@@ -1,0 +1,925 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>東京旅行プランニングガイド — 2026.04.19–21</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@300;400;500;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --cream: #fdf8f0;
+  --cream-warm: #faf3e7;
+  --cream-deep: #f2e9d8;
+  --card: #ffffff;
+  --card-hover: #fffcf7;
+  --sky: #7bb8e0;
+  --sky-soft: #a8d4f0;
+  --sky-pale: #daedf9;
+  --pink: #e8879e;
+  --pink-soft: #f2b0c0;
+  --pink-pale: #fce4eb;
+  --lavender: #a896d3;
+  --lavender-soft: #cec0ea;
+  --lavender-pale: #ece6f8;
+  --gold: #c8a24e;
+  --gold-soft: #dfc07a;
+  --gold-pale: #f5ecd0;
+  --mint: #6dc4a8;
+  --text: #2a2433;
+  --text-sub: #5a5468;
+  --text-dim: #9490a3;
+  --border: rgba(42,36,51,0.07);
+  --border-hi: rgba(42,36,51,0.13);
+  --shadow-soft: 0 2px 20px rgba(42,36,51,0.05);
+  --shadow-hover: 0 8px 40px rgba(42,36,51,0.08);
+  --display: 'Playfair Display', serif;
+  --body: 'M PLUS Rounded 1c', sans-serif;
+  --r: 18px;
+  --r-sm: 12px;
+}
+
+*,*::before,*::after { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior: smooth; background: var(--cream); }
+
+body {
+  font-family: var(--body);
+  font-weight: 400;
+  color: var(--text);
+  background: var(--cream);
+  line-height: 1.9;
+  overflow-x: hidden;
+  font-size: 15px;
+}
+
+/* === SPARKLE BG === */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(1.5px 1.5px at 12% 18%, rgba(200,162,78,0.3) 50%, transparent 50%),
+    radial-gradient(1px 1px at 38% 8%, rgba(232,135,158,0.2) 50%, transparent 50%),
+    radial-gradient(1.5px 1.5px at 72% 28%, rgba(123,184,224,0.25) 50%, transparent 50%),
+    radial-gradient(1px 1px at 88% 62%, rgba(168,150,211,0.2) 50%, transparent 50%),
+    radial-gradient(1.5px 1.5px at 22% 75%, rgba(200,162,78,0.25) 50%, transparent 50%),
+    radial-gradient(1px 1px at 55% 45%, rgba(123,184,224,0.2) 50%, transparent 50%),
+    radial-gradient(1px 1px at 65% 82%, rgba(232,135,158,0.18) 50%, transparent 50%),
+    radial-gradient(1.5px 1.5px at 45% 92%, rgba(168,150,211,0.22) 50%, transparent 50%);
+  background-size: 350px 350px;
+  pointer-events: none;
+  z-index: 0;
+  animation: sparkDrift 30s ease-in-out infinite alternate;
+}
+@keyframes sparkDrift { 0%{transform:translateY(0)} 100%{transform:translateY(-20px)} }
+
+/* === NAV === */
+.nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 200;
+  background: rgba(253,248,240,0.7);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border);
+  transition: all 0.4s;
+}
+.nav.scrolled { background: rgba(253,248,240,0.95); box-shadow: var(--shadow-soft); }
+
+.nav-inner {
+  max-width: 1060px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 58px;
+}
+
+.nav-brand {
+  font-family: var(--display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, var(--pink), var(--sky), var(--lavender));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.nav-links { display: flex; gap: 0.2rem; list-style: none; }
+.nav-links a {
+  color: var(--text-sub);
+  text-decoration: none;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.4rem 0.75rem;
+  border-radius: 8px;
+  transition: all 0.3s;
+}
+.nav-links a:hover, .nav-links a.on { color: var(--pink); background: var(--pink-pale); }
+
+/* === HERO === */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 60% 50% at 25% 40%, rgba(123,184,224,0.12) 0%, transparent 70%),
+    radial-gradient(ellipse 50% 50% at 75% 50%, rgba(232,135,158,0.1) 0%, transparent 60%),
+    radial-gradient(ellipse 40% 40% at 50% 85%, rgba(168,150,211,0.08) 0%, transparent 50%);
+  animation: heroPulse 14s ease-in-out infinite alternate;
+}
+@keyframes heroPulse { 0%{transform:scale(1)} 100%{transform:scale(1.05) rotate(2deg)} }
+
+.hero-content { position: relative; z-index: 2; max-width: 750px; }
+
+.hero-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.35em;
+  color: var(--pink);
+  background: var(--pink-pale);
+  border: 1px solid rgba(232,135,158,0.2);
+  padding: 0.5rem 1.5rem;
+  border-radius: 100px;
+  margin-bottom: 2rem;
+}
+
+.hero h1 {
+  font-family: var(--display);
+  font-size: clamp(2.4rem, 6vw, 4.5rem);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  margin-bottom: 1.2rem;
+  background: linear-gradient(155deg, var(--text) 20%, var(--pink) 50%, var(--sky) 80%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-desc {
+  font-size: 0.9rem;
+  color: var(--text-sub);
+  max-width: 580px;
+  margin: 0 auto 2.5rem;
+}
+
+.hero-tags {
+  display: flex;
+  gap: 0.7rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.htag {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 100px;
+  padding: 0.55rem 1.1rem;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--text-sub);
+  box-shadow: var(--shadow-soft);
+  transition: all 0.3s;
+}
+.htag:hover { transform: translateY(-2px); box-shadow: var(--shadow-hover); }
+
+.scroll-hint {
+  position: absolute;
+  bottom: 2.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.25em;
+  color: var(--text-dim);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  animation: bounce 2.5s ease-in-out infinite;
+}
+.scroll-hint .arr {
+  width: 16px; height: 16px;
+  border-right: 2px solid var(--gold-soft);
+  border-bottom: 2px solid var(--gold-soft);
+  transform: rotate(45deg);
+}
+@keyframes bounce { 0%,100%{transform:translateX(-50%) translateY(0)} 50%{transform:translateX(-50%) translateY(6px)} }
+
+/* === MAIN === */
+.wrap {
+  position: relative;
+  z-index: 1;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 1.5rem 5rem;
+}
+
+/* === SECTION HEAD === */
+.sh {
+  text-align: center;
+  padding: 5rem 0 2.5rem;
+}
+.sh .pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.6rem;
+  font-weight: 800;
+  letter-spacing: 0.3em;
+  padding: 0.35rem 1rem;
+  border-radius: 100px;
+  margin-bottom: 0.8rem;
+}
+.pill-pink { color: var(--pink); background: var(--pink-pale); }
+.pill-sky { color: var(--sky); background: var(--sky-pale); }
+.pill-lav { color: var(--lavender); background: var(--lavender-pale); }
+.pill-gold { color: var(--gold); background: var(--gold-pale); }
+.pill-mint { color: var(--mint); background: rgba(109,196,168,0.1); }
+
+.sh h2 {
+  font-family: var(--display);
+  font-size: clamp(1.6rem, 3.5vw, 2.3rem);
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--text);
+}
+.sh p { color: var(--text-sub); font-size: 0.88rem; max-width: 560px; margin: 0.7rem auto 0; }
+
+/* === CARD === */
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--r);
+  padding: 2rem;
+  margin-bottom: 1.3rem;
+  box-shadow: var(--shadow-soft);
+  transition: all 0.4s;
+  position: relative;
+  overflow: hidden;
+}
+.card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  border-radius: var(--r) var(--r) 0 0;
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+.card:hover { transform: translateY(-3px); box-shadow: var(--shadow-hover); border-color: var(--border-hi); }
+.card:hover::before { opacity: 1; }
+.card-pink::before { background: linear-gradient(90deg, var(--pink-soft), var(--pink), var(--pink-soft)); }
+.card-sky::before { background: linear-gradient(90deg, var(--sky-soft), var(--sky), var(--sky-soft)); }
+.card-lav::before { background: linear-gradient(90deg, var(--lavender-soft), var(--lavender), var(--lavender-soft)); }
+.card-gold::before { background: linear-gradient(90deg, var(--gold-soft), var(--gold), var(--gold-soft)); }
+
+.card h3 {
+  font-family: var(--display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 0.8rem;
+  color: var(--text);
+}
+.card p { font-size: 0.85rem; color: var(--text-sub); line-height: 1.9; }
+.card p + p { margin-top: 0.6rem; }
+
+/* === HIGHLIGHTS === */
+.hp { color: var(--pink); font-weight: 700; }
+.hs { color: var(--sky); font-weight: 700; }
+.hl { color: var(--lavender); font-weight: 700; }
+.hg { color: var(--gold); font-weight: 700; }
+
+/* === TABLE === */
+.tw { overflow-x: auto; margin: 1rem 0; border-radius: var(--r-sm); border: 1px solid var(--border); }
+table { width: 100%; border-collapse: collapse; font-size: 0.8rem; }
+thead th {
+  background: var(--cream-warm);
+  font-weight: 700;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  color: var(--pink);
+  text-align: left;
+  padding: 0.85rem 1rem;
+  border-bottom: 2px solid var(--pink-pale);
+  white-space: nowrap;
+}
+tbody td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid var(--border);
+  color: var(--text-sub);
+  vertical-align: top;
+}
+tbody tr:hover { background: rgba(232,135,158,0.03); }
+tbody tr:last-child td { border-bottom: none; }
+td:first-child { font-weight: 700; color: var(--text); white-space: nowrap; }
+
+/* === INFO BOX === */
+.info {
+  border-radius: var(--r-sm);
+  padding: 1.1rem 1.3rem;
+  margin: 1rem 0;
+  font-size: 0.82rem;
+  line-height: 1.85;
+  display: flex;
+  gap: 0.7rem;
+  align-items: flex-start;
+}
+.info-ico { flex-shrink: 0; font-size: 1rem; margin-top: 0.1rem; }
+.info-pink { background: var(--pink-pale); border: 1px solid rgba(232,135,158,0.2); color: var(--text); }
+.info-sky { background: var(--sky-pale); border: 1px solid rgba(123,184,224,0.2); color: var(--text); }
+.info-lav { background: var(--lavender-pale); border: 1px solid rgba(168,150,211,0.2); color: var(--text); }
+.info-gold { background: var(--gold-pale); border: 1px solid rgba(200,162,78,0.2); color: var(--text); }
+
+/* === PLAN TABS === */
+.plans {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+.plan {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--r);
+  padding: 1.6rem;
+  box-shadow: var(--shadow-soft);
+  transition: all 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+.plan:hover { transform: translateY(-3px); box-shadow: var(--shadow-hover); }
+.plan .plan-badge {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 4px;
+}
+.plan-a .plan-badge { background: linear-gradient(90deg, var(--pink-soft), var(--gold-soft)); }
+.plan-b .plan-badge { background: linear-gradient(90deg, var(--sky-soft), var(--lavender-soft)); }
+
+.plan h4 {
+  font-family: var(--display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin: 0.5rem 0 0.3rem;
+  color: var(--text);
+}
+.plan .plan-sub {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.7rem;
+}
+.plan-a .plan-sub { color: var(--pink); }
+.plan-b .plan-sub { color: var(--sky); }
+.plan p { font-size: 0.82rem; color: var(--text-sub); line-height: 1.8; }
+
+/* === CAFE CARDS === */
+.cafes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 0.8rem;
+  margin: 1.2rem 0;
+}
+.cafe {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  padding: 1.2rem;
+  box-shadow: var(--shadow-soft);
+  transition: all 0.3s;
+}
+.cafe:hover { transform: translateY(-2px); box-shadow: var(--shadow-hover); }
+.cafe .cf-name {
+  font-family: var(--display);
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 0.2rem;
+  line-height: 1.3;
+}
+.cafe .cf-area {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.5rem;
+}
+.cf-area-pink { color: var(--pink); }
+.cf-area-sky { color: var(--sky); }
+.cf-area-lav { color: var(--lavender); }
+.cafe .cf-desc {
+  font-size: 0.75rem;
+  color: var(--text-dim);
+  line-height: 1.7;
+}
+
+/* === TIMELINE === */
+.tl { position: relative; padding-left: 2.6rem; }
+.tl::before {
+  content: '';
+  position: absolute;
+  left: 8px; top: 0; bottom: 0;
+  width: 2.5px;
+  border-radius: 2px;
+}
+.tl-pink::before { background: linear-gradient(180deg, var(--pink), var(--pink-pale)); }
+.tl-sky::before { background: linear-gradient(180deg, var(--sky), var(--sky-pale)); }
+.tl-lav::before { background: linear-gradient(180deg, var(--lavender), var(--lavender-pale)); }
+
+.tl-i { position: relative; margin-bottom: 1.6rem; }
+.tl-i::before {
+  content: '';
+  position: absolute;
+  left: -2.28rem; top: 0.5rem;
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  border: 2.5px solid;
+  background: var(--cream);
+}
+.tl-pink .tl-i::before { border-color: var(--pink); }
+.tl-sky .tl-i::before { border-color: var(--sky); }
+.tl-lav .tl-i::before { border-color: var(--lavender); }
+.tl-i.hi::before { border-width: 0; }
+.tl-pink .tl-i.hi::before { background: var(--pink); box-shadow: 0 0 10px rgba(232,135,158,0.4); }
+.tl-sky .tl-i.hi::before { background: var(--sky); box-shadow: 0 0 10px rgba(123,184,224,0.4); }
+.tl-lav .tl-i.hi::before { background: var(--lavender); box-shadow: 0 0 10px rgba(168,150,211,0.4); }
+
+.tl-time {
+  font-weight: 800;
+  font-size: 0.78rem;
+  margin-bottom: 0.15rem;
+}
+.tl-pink .tl-time { color: var(--pink); }
+.tl-sky .tl-time { color: var(--sky); }
+.tl-lav .tl-time { color: var(--lavender); }
+
+.tl-title {
+  font-family: var(--display);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 0.25rem;
+}
+.tl-desc { font-size: 0.82rem; color: var(--text-sub); line-height: 1.8; }
+
+/* === CONCLUSION STRIP === */
+.conclusion-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.8rem;
+  margin: 1.5rem 0;
+}
+.cs-item {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--r);
+  padding: 1.5rem 1.2rem;
+  text-align: center;
+  box-shadow: var(--shadow-soft);
+  transition: all 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+.cs-item:hover { transform: translateY(-3px); box-shadow: var(--shadow-hover); }
+.cs-item::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 4px;
+}
+.cs-1::before { background: linear-gradient(90deg, var(--gold-soft), var(--pink-soft)); }
+.cs-2::before { background: linear-gradient(90deg, var(--pink-soft), var(--sky-soft)); }
+.cs-3::before { background: linear-gradient(90deg, var(--sky-soft), var(--lavender-soft)); }
+
+.cs-item .cs-num {
+  font-family: var(--display);
+  font-size: 2.2rem;
+  font-weight: 800;
+  line-height: 1;
+  margin-bottom: 0.4rem;
+}
+.cs-1 .cs-num { color: var(--gold); }
+.cs-2 .cs-num { color: var(--pink); }
+.cs-3 .cs-num { color: var(--sky); }
+
+.cs-item .cs-label {
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  color: var(--text-dim);
+  margin-bottom: 0.3rem;
+}
+.cs-item .cs-title {
+  font-family: var(--display);
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--text);
+}
+.cs-item .cs-desc {
+  font-size: 0.72rem;
+  color: var(--text-dim);
+  margin-top: 0.2rem;
+}
+
+/* === FOOTER === */
+footer {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding: 4rem 2rem 2.5rem;
+  border-top: 1px solid var(--border);
+}
+footer .ft-magic {
+  font-family: var(--display);
+  font-size: 1.1rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, var(--pink), var(--sky), var(--lavender));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 0.5rem;
+}
+footer p { font-size: 0.68rem; color: var(--text-dim); }
+
+/* === REVEAL === */
+.rv { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s ease; }
+.rv.vis { opacity: 1; transform: translateY(0); }
+
+/* === RESPONSIVE === */
+@media (max-width:768px) {
+  .nav-links { display: none; }
+  .plans { grid-template-columns: 1fr; }
+  .cafes { grid-template-columns: 1fr; }
+  .conclusion-strip { grid-template-columns: 1fr; }
+  .wrap { padding: 0 1rem 4rem; }
+  .card { padding: 1.5rem; }
+  .tl { padding-left: 2rem; }
+  .tl-i::before { left: -1.65rem; }
+  .hero-tags { flex-direction: column; align-items: center; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <div class="nav-brand">✦ Tokyo Trip Guide</div>
+    <ul class="nav-links">
+      <li><a href="#overview">結論</a></li>
+      <li><a href="#day1">DAY 1</a></li>
+      <li><a href="#day2">DAY 2</a></li>
+      <li><a href="#day3">DAY 3</a></li>
+      <li><a href="#summary">完成形</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <div class="hero-pill">✦ TRIP PLANNING GUIDE ✦</div>
+    <h1>Tokyo Trip<br>Planning Guide</h1>
+    <p class="hero-desc">広島発着 2泊3日 — 銀座カフェ巡り、ディズニーシー、チームラボ。舞浜拠点で移動がきれいにつながる東京旅行プラン。</p>
+    <div class="hero-tags">
+      <div class="htag">☕ カフェ巡り</div>
+      <div class="htag">✨ ディズニーシー</div>
+      <div class="htag">🌊 チームラボ</div>
+      <div class="htag">🏨 舞浜リゾート</div>
+    </div>
+  </div>
+  <div class="scroll-hint">SCROLL<div class="arr"></div></div>
+</section>
+
+<!-- CONTENT -->
+<div class="wrap">
+
+<!-- === OVERVIEW === -->
+<section id="overview">
+  <div class="sh rv">
+    <div class="pill pill-pink">✦ Overview</div>
+    <h2>まず結論</h2>
+    <p>ホテルが舞浜だから、初日は「都心でカフェ巡り→夕方に舞浜へ」、3日目は「豊洲周辺で回ってから羽田へ」で移動がきれいにつながる</p>
+  </div>
+
+  <div class="card card-pink rv">
+    <h3>1日目のカフェ巡りは銀座がかなり相性いい</h3>
+    <p>銀座は<span class="hp">羽田から出やすく</span>、きれいめ・上品系のカフェが集まりやすく、初日の東京っぽさも味わいやすいエリアです。</p>
+    <p>ただし、<span class="hs">「カフェ密度」と「3日目のチームラボとのつながり」</span>まで考えると、清澄白河〜門前仲町〜豊洲エリアもかなり優秀な選択肢です。</p>
+  </div>
+
+  <div class="card card-gold rv">
+    <h3>おすすめエリア比較</h3>
+    <div class="tw">
+      <table>
+        <thead>
+          <tr><th>エリア</th><th>向いてる気分</th><th>メリット</th><th>向いてる日</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>銀座</td><td>王道、きれいめ、東京らしさ</td><td>羽田から出やすく、初日に観光感がある</td><td>1日目</td></tr>
+          <tr><td>丸の内・東京駅</td><td>洗練、歩きやすさ、移動重視</td><td>アクセスしやすく、舞浜方面へ移動しやすい</td><td>1日目</td></tr>
+          <tr><td>清澄白河〜門仲</td><td>コーヒー中心、おしゃれ散歩</td><td>カフェ巡り向き、豊洲方面にもつなぎやすい</td><td>1日目 or 3日目</td></tr>
+          <tr><td>豊洲</td><td>無駄なく回りたい</td><td>チームラボが新豊洲駅徒歩1分</td><td>3日目</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- === DAY 1 === -->
+<section id="day1">
+  <div class="sh rv">
+    <div class="pill pill-pink">☕ Day 1 — April 19</div>
+    <h2>初日はカフェ巡りで<br>東京らしさを味わう</h2>
+    <p>11:45羽田着 → 13:00前後から都心で動き始め。3〜4軒詰め込むより2〜3軒＋街歩きがちょうどいい</p>
+  </div>
+
+  <!-- TWO PLANS -->
+  <div class="plans rv">
+    <div class="plan plan-a">
+      <div class="plan-badge"></div>
+      <h4>プランA：銀座メイン</h4>
+      <div class="plan-sub">きれいめ王道 — おすすめ度 ★★★</div>
+      <p>初東京感やきれいめカフェ巡りを優先するならこれが一番おすすめ。羽田→銀座方面へ移動 → 1〜2軒カフェ → 余裕があれば丸の内側へ → 夕方に舞浜へチェックイン。</p>
+    </div>
+    <div class="plan plan-b">
+      <div class="plan-badge"></div>
+      <h4>プランB：清澄白河〜門仲</h4>
+      <div class="plan-sub">コーヒー好き向き — おすすめ度 ★★★</div>
+      <p>「映える」よりコーヒーそのものや街の空気感を楽しみたいならこっちもかなり良い。2〜3軒カフェをはしご → 夕方に舞浜へ移動。</p>
+    </div>
+  </div>
+
+  <!-- CAFES -->
+  <div class="card card-pink rv">
+    <h3>きれいめ王道カフェ候補</h3>
+    <div class="cafes">
+      <div class="cafe">
+        <div class="cf-name">THE HOUSE K.Minamoto</div>
+        <div class="cf-area cf-area-pink">銀座6丁目</div>
+        <div class="cf-desc">落ち着いた高級感のある雰囲気。デザート人気が高い。きれいめカフェの筆頭候補。</div>
+      </div>
+      <div class="cafe">
+        <div class="cf-name">BUG Cafe</div>
+        <div class="cf-area cf-area-pink">東京駅・丸の内</div>
+        <div class="cf-desc">コーヒー＆デザート評価◎、Wi-Fiあり。朝昼利用しやすいカジュアルモダンな雰囲気。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card card-sky rv">
+    <h3>コーヒー巡り向きカフェ候補</h3>
+    <div class="cafes">
+      <div class="cafe">
+        <div class="cf-name">MONNAKA COFFEE</div>
+        <div class="cf-area cf-area-sky">門前仲町</div>
+        <div class="cf-desc">朝から夜まで営業。落ち着いた雰囲気で旅行者人気あり。1日目にも3日目にも使える。</div>
+      </div>
+      <div class="cafe">
+        <div class="cf-name">Tiny Paradise Coffee</div>
+        <div class="cf-area cf-area-sky">富岡エリア</div>
+        <div class="cf-desc">レビュー評価が高い。プリンやカヌレなど軽いカフェ巡り向き。</div>
+      </div>
+      <div class="cafe">
+        <div class="cf-name">sunday zoo coffee & beans</div>
+        <div class="cf-area cf-area-lav">清澄白河</div>
+        <div class="cf-desc">スペシャルティ寄りの落ち着いた一杯を楽しみたい時に相性よし。</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODEL COURSE -->
+  <div class="card card-gold rv">
+    <h3>1日目モデルコース</h3>
+    <p style="margin-bottom:1rem; font-size:0.82rem; color:var(--text-dim);">初日なら銀座＋東京駅周辺のミックスがおすすめ。羽田から入りやすく、疲れすぎず、東京らしい街並みも楽しめます。</p>
+    <div class="tl tl-pink">
+      <div class="tl-i">
+        <div class="tl-time">11:45</div>
+        <div class="tl-title">羽田空港着</div>
+        <div class="tl-desc">広島空港10:25発のフライトで到着。</div>
+      </div>
+      <div class="tl-i">
+        <div class="tl-time">12:30–13:00</div>
+        <div class="tl-title">都心へ移動完了</div>
+        <div class="tl-desc">羽田から東京駅は電車で約30分、バスで約30〜50分。</div>
+      </div>
+      <div class="tl-i hi">
+        <div class="tl-time">13:00–14:15</div>
+        <div class="tl-title">銀座で1軒目</div>
+        <div class="tl-desc">THE HOUSE K.Minamoto等できれいめカフェ体験。</div>
+      </div>
+      <div class="tl-i hi">
+        <div class="tl-time">14:30–15:45</div>
+        <div class="tl-title">銀座でもう1軒 or 周辺散歩</div>
+        <div class="tl-desc">2軒目のカフェか、銀座の街並みを散策。</div>
+      </div>
+      <div class="tl-i">
+        <div class="tl-time">16:15–17:15</div>
+        <div class="tl-title">東京駅・丸の内へ移動</div>
+        <div class="tl-desc">BUG Cafeなどで軽く休憩。</div>
+      </div>
+      <div class="tl-i">
+        <div class="tl-time">18:00頃</div>
+        <div class="tl-title">舞浜へ移動・チェックイン</div>
+        <div class="tl-desc">詰め込みすぎず、2日目のディズニーシーに響きにくい流れ。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- === DAY 2 === -->
+<section id="day2">
+  <div class="sh rv">
+    <div class="pill pill-sky">✨ Day 2 — April 20</div>
+    <h2>ディズニーシーに全振り</h2>
+    <p>朝から晩までディズニーシー。この日は予定を足さないのが正解。</p>
+  </div>
+
+  <div class="card card-sky rv">
+    <h3>2日目の考え方</h3>
+    <p>2日目は朝から晩まで<span class="hs">東京ディズニーシー</span>なので、この日は予定を足さないのが正解です。</p>
+    <p>ホテルが舞浜リゾートエリアなので、前泊の動線は良く、翌朝の移動ストレスを抑えやすいのが大きなメリット。</p>
+    <div class="info info-sky">
+      <div class="info-ico">💡</div>
+      <div>1日目に詰め込みすぎず、ゆっくり舞浜で前泊しておくことで、2日目のパーク滞在のパフォーマンスが最大化されます。</div>
+    </div>
+  </div>
+</section>
+
+<!-- === DAY 3 === -->
+<section id="day3">
+  <div class="sh rv">
+    <div class="pill pill-lav">🌊 Day 3 — April 21</div>
+    <h2>豊洲周辺で無駄なく<br>動いてから羽田へ</h2>
+    <p>12:30チームラボ入場を軸に、午前は近場カフェ1軒、午後は空港方向で軽く過ごす</p>
+  </div>
+
+  <div class="card card-lav rv">
+    <h3>3日目の基本方針</h3>
+    <p>チームラボプラネッツは豊洲エリア、<span class="hl">新豊洲駅から徒歩1分</span>。営業時間は8:30〜22:00、最終入館は閉館1時間前。</p>
+    <p>12:30入場なら、午前は<span class="hl">豊洲・門前仲町・清澄白河のどこか1エリア</span>でカフェ1軒。終了後は空港に向かいやすい場所で軽く過ごすのがちょうどいい。</p>
+    <div class="info info-lav">
+      <div class="info-ico">🕐</div>
+      <div>舞浜から羽田空港方面は空港連絡バスで約55分・¥1,300。3日目は<span class="hl">17:00前後には空港移動開始</span>を目安にすると安心。</div>
+    </div>
+  </div>
+
+  <div class="card card-lav rv">
+    <h3>3日目モデルコース</h3>
+    <div class="tl tl-lav">
+      <div class="tl-i">
+        <div class="tl-time">朝</div>
+        <div class="tl-title">ホテルチェックアウト</div>
+        <div class="tl-desc">荷物をまとめて出発準備。</div>
+      </div>
+      <div class="tl-i hi">
+        <div class="tl-time">10:00–11:15</div>
+        <div class="tl-title">門前仲町 or 清澄白河でカフェ1軒</div>
+        <div class="tl-desc">MONNAKA COFFEE、Tiny Paradise Coffee、sunday zoo等が候補。</div>
+      </div>
+      <div class="tl-i hi">
+        <div class="tl-time">12:30</div>
+        <div class="tl-title">チームラボプラネッツ入場</div>
+        <div class="tl-desc">約2時間の没入体験。</div>
+      </div>
+      <div class="tl-i">
+        <div class="tl-time">14:30–15:00</div>
+        <div class="tl-title">チームラボ終了</div>
+        <div class="tl-desc">体験終了の目安。</div>
+      </div>
+      <div class="tl-i">
+        <div class="tl-time">15:30–16:30</div>
+        <div class="tl-title">豊洲で軽くランチかお茶</div>
+        <div class="tl-desc">Royal Garden Cafe（ららぽーと豊洲内）やKunisuke Coffee（築地寄り）が候補。</div>
+      </div>
+      <div class="tl-i hi">
+        <div class="tl-time">17:00頃</div>
+        <div class="tl-title">羽田空港へ移動開始</div>
+        <div class="tl-desc">19:40発のフライトに対して余裕をもって空港へ。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card card-gold rv">
+    <h3>3日目のカフェ候補</h3>
+    <div class="cafes">
+      <div class="cafe">
+        <div class="cf-name">Royal Garden Cafe & Tavern</div>
+        <div class="cf-area cf-area-lav">ららぽーと豊洲</div>
+        <div class="cf-desc">席数多めで使いやすさ重視。チームラボ前後にアクセス◎。</div>
+      </div>
+      <div class="cafe">
+        <div class="cf-name">MONNAKA COFFEE</div>
+        <div class="cf-area cf-area-sky">門前仲町</div>
+        <div class="cf-desc">落ち着いて寄りやすい定番。午前のカフェタイムに最適。</div>
+      </div>
+      <div class="cafe">
+        <div class="cf-name">Tiny Paradise Coffee</div>
+        <div class="cf-area cf-area-sky">富岡エリア</div>
+        <div class="cf-desc">スイーツ込みで短時間休憩向き。プリン＆カヌレが人気。</div>
+      </div>
+      <div class="cafe">
+        <div class="cf-name">Kunisuke Coffee</div>
+        <div class="cf-area cf-area-lav">築地寄り</div>
+        <div class="cf-desc">静かめに一杯飲みたい時に。チームラボ後の余韻に◎。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- === SUMMARY === -->
+<section id="summary">
+  <div class="sh rv">
+    <div class="pill pill-gold">✦ Complete Plan</div>
+    <h2>旅行全体のおすすめ完成形</h2>
+    <p>1日目は東京らしさ重視、2日目は全振り、3日目は豊洲周辺で無駄なく動ける</p>
+  </div>
+
+  <div class="conclusion-strip rv">
+    <div class="cs-item cs-1">
+      <div class="cs-num">19</div>
+      <div class="cs-label">DAY 1 — SAT</div>
+      <div class="cs-title">銀座カフェ巡り</div>
+      <div class="cs-desc">東京らしさ重視</div>
+    </div>
+    <div class="cs-item cs-2">
+      <div class="cs-num">20</div>
+      <div class="cs-label">DAY 2 — SUN</div>
+      <div class="cs-title">ディズニーシー</div>
+      <div class="cs-desc">全振り</div>
+    </div>
+    <div class="cs-item cs-3">
+      <div class="cs-num">21</div>
+      <div class="cs-label">DAY 3 — MON</div>
+      <div class="cs-title">チームラボ＋豊洲</div>
+      <div class="cs-desc">無駄なく → 羽田へ</div>
+    </div>
+  </div>
+
+  <div class="card card-gold rv">
+    <h3>カフェ候補を先に絞るなら</h3>
+    <div class="plans">
+      <div class="plan plan-a">
+        <div class="plan-badge"></div>
+        <h4>きれいめ王道なら</h4>
+        <div class="plan-sub">銀座・丸の内エリア</div>
+        <p>THE HOUSE K.Minamoto 銀座店、BUG Cafe。初日の東京感と上品な雰囲気を重視。</p>
+      </div>
+      <div class="plan plan-b">
+        <div class="plan-badge"></div>
+        <h4>コーヒー巡り感なら</h4>
+        <div class="plan-sub">清澄白河・門前仲町</div>
+        <p>MONNAKA COFFEE、Tiny Paradise Coffee、sunday zoo coffee & beans。街の空気感を楽しむ。</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="info info-pink rv">
+    <div class="info-ico">✨</div>
+    <div>この流れなら、初日から詰め込みすぎず、2日目のディズニーシーにも響きにくく、3日目は豊洲周辺で無駄なく動けて、安心して羽田へ向かえます！</div>
+  </div>
+</section>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="ft-magic">✦ Have a wonderful trip! ✦</div>
+  <p>東京旅行プランニングガイド — 2026.04.19–21 — Ginza · DisneySea · teamLab</p>
+</footer>
+
+<script>
+// Reveal
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('vis'); });
+}, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+document.querySelectorAll('.rv').forEach(el => obs.observe(el));
+
+// Nav
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('scrolled', window.scrollY > 40);
+  const secs = document.querySelectorAll('section[id]');
+  const links = document.querySelectorAll('.nav-links a');
+  let cur = '';
+  secs.forEach(s => { if (window.scrollY >= s.offsetTop - 100) cur = s.id; });
+  links.forEach(l => l.classList.toggle('on', l.getAttribute('href') === '#' + cur));
+});
+</script>
+</body>
+</html>
